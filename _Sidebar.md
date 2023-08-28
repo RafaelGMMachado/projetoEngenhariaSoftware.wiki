@@ -1,7 +1,7 @@
 ## Nameless Tech
 
 - [Home](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki)
-- [Descrição]
+- [Descrição](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Descrição)
 - [Equipe]
 
 ***
