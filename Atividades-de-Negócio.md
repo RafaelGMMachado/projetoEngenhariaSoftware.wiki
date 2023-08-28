@@ -3,6 +3,7 @@
 * Informa as especificações do computador e o tempo que deseja alocar
 
 ## Locatário
+* Informa as especificações do computador que deseja colocar para alocação
 * Disponibiliza uma máquina para alocação
 
 ## Empresa
