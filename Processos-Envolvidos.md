@@ -2,7 +2,7 @@
 ***
 
 Locatário deseja alugar um computador.
-![Processo1](image/Processos Envolvidos/1.png)
+![Processo1](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Processos%20Envolvidos/1.png)
 
 ### Disponibilizar computador para alocação
 ***
