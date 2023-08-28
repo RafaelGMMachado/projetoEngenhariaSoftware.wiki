@@ -1,4 +1,4 @@
-## Locador
+![teste](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Processos%20Envolvidos/1.png)## Locador
 * Solicita a alocação de um computador
 * Informa as especificações do computador e o tempo que deseja alocar
 
