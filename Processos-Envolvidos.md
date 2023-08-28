@@ -8,5 +8,5 @@ Locatário deseja alugar um computador.
 ***
 
 Locador deseja locar seu computador
-![Processo2](image/Processos Envolvidos/2.png)
+![Processo2](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Processos%20Envolvidos/2.png)
 
