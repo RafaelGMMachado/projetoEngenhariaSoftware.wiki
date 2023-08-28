@@ -7,4 +7,4 @@
 ***
 
 - [Atividades de Negócio](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Atividades-de-Negócio)
-- [Processos Envolvidos]
+- [Processos Envolvidos](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Processos-Envolvidos)
