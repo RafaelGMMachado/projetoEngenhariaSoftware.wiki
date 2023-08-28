@@ -6,5 +6,5 @@
 
 ***
 
-- [Atividades de Negócio]
+- [Atividades de Negócio](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Atividades-de-Negócio)
 - [Processos Envolvidos]
