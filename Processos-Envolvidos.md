@@ -2,9 +2,11 @@
 ***
 
 Locatário deseja alugar um computador.
+![Processo1](image/Processos Envolvidos/1.png)
 
 ### Disponibilizar computador para alocação
 ***
 
 Locador deseja locar seu computador
+![Processo2](image/Processos Envolvidos/2.png)
 
