@@ -1,3 +1,3 @@
-A FAR Tech tem como objetivo disponibilizar tempo de uso de computadores mais sofisticados para usuários que têm máquinas mais limitadas.
+A FAR Tech tem como principal objetivo oferecer aos usuários com máquinas menos potentes acesso a computadores mais sofisticados por meio de um serviço de tempo de uso.
 
-A empresa busca possibilitar a conexão entre pessoas que desejam alocar máquinas específicas para usos diversos com as que detêm essas máquinas.
+A empresa visa facilitar a conexão entre indivíduos que buscam alocar máquinas especializadas para diversas finalidades e aqueles que possuem essas máquinas disponíveis.
