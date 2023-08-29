@@ -3,6 +3,11 @@
 
 Locatário deseja alugar um computador.
 ![Processo1](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Processos%20Envolvidos/1.png)
+- Tempo de locação
+- Maquina que deseja alocar (acho que aqui não precisaria passar tudo tipo: processador e talz, pois isso estaria na tela, faria parte do app)
+Fazer um processo de aumentar ou cancelar a locação?
+Colocar o processo de pagamento?
+Colocar envio de mensagem falando que o processo de preparação da maquina foi concluido?
 
 ### Disponibilizar computador para alocação
 ***
