@@ -5,7 +5,7 @@ Locatário deseja alugar um computador.
 ![Processo1](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Processos%20Envolvidos/1.png)
 - Período de locação
 - Maquina desejada (acho que aqui não precisaria passar tudo tipo: processador e talz, pois isso estaria na tela, faria parte do app)
-- Informações do usuário (será que nesse caso seria interessante colocar cadastro para manter as informações de cada user??)
+- Informações do usuário (será que nesse caso seria interessante colocar cadastro para manter as informações de cada user??) Poderia ter 2 opções, uma sem cadastro (para algo unico) ou com cadastro, para alguem que usa continuamente
 
 Como ficaria a parte dos dados bancários? Seria nesse mesmo fluxo?
 Fazer um processo de aumentar ou cancelar a locação?
