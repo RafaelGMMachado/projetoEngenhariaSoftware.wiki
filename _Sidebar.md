@@ -3,12 +3,8 @@
 - [Home](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki)
 - [Descrição](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Descrição)
 - [Equipe](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Equipe)
-
 ***
-
 - [Atividades de Negócio](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Atividades-de-Negócio)
 - [Processos Envolvidos](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Processos-Envolvidos)
-
 ***
-
 - [Protótipos](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Prot%C3%B3tipos)
