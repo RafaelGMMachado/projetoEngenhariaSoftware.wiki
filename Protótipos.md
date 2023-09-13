@@ -1,1 +1,1 @@
-addasads
+![Tela_AlugarComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_AlugarComputador.png)
