@@ -9,3 +9,5 @@
 - [Casos de Uso](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Casos-de-Uso)
 ***
 - [Protótipos](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Prot%C3%B3tipos)
+***
+- [Casos de Uso](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Casos-de-Uso)
