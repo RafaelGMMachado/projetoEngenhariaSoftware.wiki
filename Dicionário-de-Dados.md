@@ -17,6 +17,7 @@
 |Casos de uso|Cadastro|
 |Descrição|Ambos os atores realizam a adesão à plataforma través deste Processo, informando dados importantes para o cadastro no sistema.|
 
+***
 
 ||Processo 002|
 |---|---|
@@ -24,6 +25,7 @@
 |Casos de uso|Cadastro|
 |Descrição|Ambos os atores realizam a adesão à plataforma través deste Processo, informando dados importantes para o cadastro no sistema.|
 
+***
 
 ||Processo 003|
 |---|---|
@@ -31,6 +33,7 @@
 |Casos de uso|Cadastro|
 |Descrição|Ambos os atores realizam a adesão à plataforma través deste Processo, informando dados importantes para o cadastro no sistema.|
 
+***
 
 ||Processo 004|
 |---|---|
@@ -38,6 +41,7 @@
 |Casos de uso|Cadastro|
 |Descrição|Ambos os atores realizam a adesão à plataforma través deste Processo, informando dados importantes para o cadastro no sistema.|
 
+***
 
 ||Processo 005|
 |---|---|
