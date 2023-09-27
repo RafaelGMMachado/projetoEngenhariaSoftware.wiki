@@ -10,3 +10,4 @@
 - [Protótipos](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Prot%C3%B3tipos)
 ***
 - [Casos de Uso](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Casos-de-Uso)
+- [Dicionário de Dados](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Dicionário-de-Dados)
