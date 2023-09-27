@@ -12,3 +12,6 @@
 
 ||Processo 001|
 |---|---|
+|Ator|Locador/Locatário|
+|Casos de uso|Cadastro|
+|Descrição|Ambos os atores realizam a adesão à plataforma través deste Processo, informando dados importantes para o cadastro no sistema.|
