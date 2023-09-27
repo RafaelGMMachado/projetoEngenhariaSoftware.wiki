@@ -1,8 +1,9 @@
 ## Dicionário de Dados
+### Atores do Sistema
 1. Locador: Usuários que tem a propriedade de uma máquina e o disponibilizarão para uso.
 2. Locatário: Usuários que desejam alocar uma máquina para uso.
 
-## Casos de Uso
+### Casos de Uso
 1. Realiza cadastro
 2. Disponibiliza computador para alocação
 3. Realiza agendamento da máquina
