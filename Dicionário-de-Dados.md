@@ -10,7 +10,36 @@
 4. Realiza pagamento
 5. Utiliza o serviço
 
+
 ||Processo 001|
+|---|---|
+|Ator|Locador/Locatário|
+|Casos de uso|Cadastro|
+|Descrição|Ambos os atores realizam a adesão à plataforma través deste Processo, informando dados importantes para o cadastro no sistema.|
+
+
+||Processo 002|
+|---|---|
+|Ator|Locador/Locatário|
+|Casos de uso|Cadastro|
+|Descrição|Ambos os atores realizam a adesão à plataforma través deste Processo, informando dados importantes para o cadastro no sistema.|
+
+
+||Processo 003|
+|---|---|
+|Ator|Locador/Locatário|
+|Casos de uso|Cadastro|
+|Descrição|Ambos os atores realizam a adesão à plataforma través deste Processo, informando dados importantes para o cadastro no sistema.|
+
+
+||Processo 004|
+|---|---|
+|Ator|Locador/Locatário|
+|Casos de uso|Cadastro|
+|Descrição|Ambos os atores realizam a adesão à plataforma través deste Processo, informando dados importantes para o cadastro no sistema.|
+
+
+||Processo 005|
 |---|---|
 |Ator|Locador/Locatário|
 |Casos de uso|Cadastro|
