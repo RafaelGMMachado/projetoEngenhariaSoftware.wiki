@@ -9,5 +9,5 @@ Por: Andrias Matheus
 
 
 ## Especificações de Computador para Alocação
-![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_CadastrarComputador.png)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_EspecificacoesComputador.png)
 Por: Fernando Shiraishi
