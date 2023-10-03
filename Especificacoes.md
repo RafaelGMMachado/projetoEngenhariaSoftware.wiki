@@ -2,7 +2,7 @@
 
 |   	| **CSU001 Disponibiliza Computador para Locação** 	|
 |---	|---	|
-| Atores  s	|   	|
+| Atores | 	s|   	
 |   	|   	|
 |   	|   	|
 |   	|   	|
