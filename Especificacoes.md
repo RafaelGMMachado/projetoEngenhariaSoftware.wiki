@@ -1,14 +1,17 @@
-# Especificação CS001 - Disponibiliza máquina para locação
+# Especificação CSU001 - Realiza agendamento da máquina
 
-|   	| **CSU001 Disponibiliza Computador para Locação** 	|
-|---	|---	|
-| Atores | Locador|	
-|Sumário   	|   	|
-|---	|---	|
-| Pré-Condições  	|   	|
-|---	|---	|
-| Pós-Condições  	|   	|
-|---	|---	|
-|Ponto de Inclusão   	|   	|
-|---	|---	|
-|Ponto de Extensão   	|   	|
+|   	                | **CSU001 - Realiza agendamento da máquina** 	|
+|---	                |---	                                        |
+| Atores                | Locador                                       |	
+| Sumário   	        | Realiza agendamento da máquina 	        |
+| Pré-Condições  	| FARTech exibirá a página de agendamento  	|
+| Pós-Condições  	| FARTech registra no a locação da máquina  	|
+| Ponto de Inclusão   	| Não há ponto de Inclusão  	                |
+| Ponto de Extensão   	| Não há ponto de Extensão  	                |
+
+### Fluxo Principal
+~~~
+1. O cliente acessa o sistema
+2. FARTech exibe a página agendamento 
+3. 
+~~~
