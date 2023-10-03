@@ -15,7 +15,7 @@ Locador deseja locar seu computador
 ### Alterar período de alocação
 ***
 
-Locador deseja locar seu computador
+Locatário deseja alterar período de disponibilidade da máquina
 ![Processo3](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Processos%20Envolvidos/3.png)
 
 
