@@ -8,6 +8,6 @@ Por: Rafael Machado
 Por: Andrias Matheus
 
 
-## Cadastrar Computador para Alocação
-![Tela_CadastrarComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_CadastrarComputador.png)
+## Especificações de Computador para Alocação
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_CadastrarComputador.png)
 Por: Fernando Shiraishi
