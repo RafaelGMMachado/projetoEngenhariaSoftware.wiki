@@ -5,7 +5,7 @@
 | Atores                | Locador                                       |	
 | Sumário   	        | Realiza agendamento da máquina 	        |
 | Pré-Condições  	| FARTech exibirá a página de agendamento  	|
-| Pós-Condições  	| FARTech registra no a locação da máquina  	|
+| Pós-Condições  	| FARTech registra a locação da máquina  	|
 | Ponto de Inclusão   	| Não há ponto de Inclusão  	                |
 | Ponto de Extensão   	| Não há ponto de Extensão  	                |
 
