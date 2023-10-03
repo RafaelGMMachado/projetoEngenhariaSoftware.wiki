@@ -9,6 +9,8 @@
 | Ponto de Inclusão   	| Não há ponto de Inclusão  	                |
 | Ponto de Extensão   	| Não há ponto de Extensão  	                |
 
+--------------------------------------------------------------------------
+
 ### Fluxo Principal
 ~~~
 1. O cliente acessa o sistema
