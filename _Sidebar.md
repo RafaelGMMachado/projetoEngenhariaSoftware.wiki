@@ -14,3 +14,5 @@
 ***
 - [Especificação | CSU0001](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificacoes)
 - [Especificação | CSU0002](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificacoes2)
+- [Especificação | CSU0003](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificacoes3)
+- [Especificação | CSU0004](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificacoes4)
