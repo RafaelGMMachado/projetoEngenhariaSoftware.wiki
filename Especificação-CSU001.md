@@ -36,6 +36,7 @@
 ### Fluxo de Excessão
 ~~~
 7.1.1 - O locatário não paga a entrada da reserva
-7.1.2 - A FARTech avisa o locatário sobre a indisponibilidade da máquina
-7.1.3 - Retorna ao segundo passo do Fluxo Principal
+7.1.2 - A FARTech avisa o locatário que a reserva não foi paga
+7.1.3 - A FARTech cancela a reserva do locatário
+7.1.4 - Retorna ao segundo passo do Fluxo Principal
 ~~~
