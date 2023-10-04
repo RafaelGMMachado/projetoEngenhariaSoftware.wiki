@@ -2,7 +2,7 @@
 
 |   	                | **CSU002 - Disponibiliza máquina** 	        |
 | ---	                | ---	                                        |
-| Atores                | Locatário                                     |	
+| Atores                | Locador                                       |	
 | Sumário   	        | Disponibiliza máquina para locação            |
 | Pré-Condições  	| FARTech exibirá a página de disponibilização 	|
 | Pós-Condições  	| FARTech registra a máquina e a disponibiliza	|
