@@ -1,7 +1,7 @@
 # Especificação CSU001 - Realiza agendamento da máquina
 
 |   	                | **CSU001 - Realiza agendamento da máquina** 	|
-|---	                |---	                                        |
+| ---	                | ---	                                        |
 | Atores                | Locador                                       |	
 | Sumário   	        | Realiza agendamento da máquina 	        |
 | Pré-Condições  	| FARTech exibirá a página de agendamento  	|
