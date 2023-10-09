@@ -27,7 +27,10 @@
 ~~~
 4.1.1 - O locatário não concorda com o preço da alocação
 4.1.2 - Retorna ao segundo passo do Fluxo Principal
+~~~
 
+### Fluxo Alternativo
+~~~
 5.1.1 - A máquina não está disponível
 5.1.2 - A FARTech avisa o locatário sobre a indisponibilidade da máquina
 5.1.3 - Retorna ao segundo passo do Fluxo Principal
