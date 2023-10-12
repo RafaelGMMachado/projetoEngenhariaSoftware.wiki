@@ -27,3 +27,5 @@
 4.1.3 - O software cancela a reserva do locatário
 4.1.4 - Retorna ao primeiro passo do Fluxo Principal
 ~~~
+
+Rafael G.M. Machado | 22.221.052-8
