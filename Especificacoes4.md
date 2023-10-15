@@ -12,8 +12,17 @@
 
 ### Fluxo Principal
 ~~~
-1.
-2. 
-3. 
+1. O locatário acessa a página de agendamentos e seleciona a máquina para alteração.
+2. O locatário verifica os horários disponíveis e confirma a alteração.
+3. A FARTech é notificada sobre a alteração de horário.
 ~~~
 
+### Fluxo Alternativo
+~~~
+Não há fluxo alternativo.
+~~~
+
+### Fluxo de Excessão
+~~~
+1. O locatário não confirma a alteração de agendamento.
+1.2. A FARTech mantém o agendamento anterior.
