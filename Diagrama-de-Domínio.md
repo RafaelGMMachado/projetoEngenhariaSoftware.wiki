@@ -1,1 +1,1 @@
-das
+![Tela_AlugarComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Diagrama%20de%20Dominio/DiagramaDominio.png)
