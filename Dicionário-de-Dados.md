@@ -4,10 +4,10 @@
 2. Locatário: Usuários que desejam alocar uma máquina para uso.
 
 ### Casos de Uso
-CSU-1. Aluga uma maquina
-CSU-2. Altera Período de disponibilidade das suas máquinas
-CSU-3. Realiza pagamento
-CSU-4. Utiliza o serviço
+CSU-1. Aluga uma maquina          
+CSU-2. Altera Período de disponibilidade das suas máquinas                         
+CSU-3. Realiza pagamento                
+CSU-4. Utiliza o serviço                     
 
 ***
 
