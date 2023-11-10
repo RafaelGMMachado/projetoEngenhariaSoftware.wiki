@@ -11,3 +11,23 @@ Por: Andrias Matheus
 ## Especificações de Computador para Alocação
 ![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_EspecificacoesComputador.png)
 Por: Fernando Shiraishi
+
+
+## Tela Agendamento
+![Tela_Agendamentos](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Agendamentos.png)
+
+
+## Tela Agendamento Locador
+![Tela_AgendamentosLocador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_AgendamentosLocador.png)
+
+
+## Tela Inicial Locador
+![Tela_InicialLocador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_InicialLocador.png)
+
+
+## Tela Detalhes Máquina Locador
+![Tela_DetalhesMaquinaLocador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_DetalhesMaquinaLocador.png)
+
+
+## Tela Cadastro Máquina
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Cadastro.png)
