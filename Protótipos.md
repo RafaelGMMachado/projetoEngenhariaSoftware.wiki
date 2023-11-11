@@ -1,15 +1,14 @@
 ### Rafael Machado
 <details>
-
 <summary>Home</summary>
 
 ## Alugar Computador
 ![Tela_AlugarComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_AlugarComputador.png)
 
-## Tela Home Locador
+## Home Locador
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocador.png)
 
-## Tela Home Locatário
+## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocatario.png)
 
 </details>
