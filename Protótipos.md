@@ -31,3 +31,14 @@ Por: Fernando Shiraishi
 
 ## Tela Usuário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Cadastro.png)
+
+###
+
+## Tela Home Locador
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Cadastro.png)
+
+## Tela Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Cadastro.png)
+
+## Tela Home Locador
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Cadastro.png)
