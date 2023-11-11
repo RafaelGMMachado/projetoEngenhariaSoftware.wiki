@@ -1,3 +1,19 @@
+<details>
+
+<summary>Rafael Machado</summary>
+
+### You can add a header
+
+You can add text within a collapsed section. 
+
+You can add an image or a code block, too.
+
+```ruby
+   puts "Hello World"
+```
+
+</details>
+
 ## Alugar Computador
 ![Tela_AlugarComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_AlugarComputador.png)
 Por: Rafael Machado
