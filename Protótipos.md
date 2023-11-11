@@ -35,10 +35,9 @@ Por: Fernando Shiraishi
 ###
 
 ## Tela Home Locador
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Cadastro.png)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocador.png)
+Por: Rafael Machado
 
 ## Tela Home Locatário
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Cadastro.png)
-
-## Tela Home Locador
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Cadastro.png)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocatario.png)
+Por: Rafael Machado
