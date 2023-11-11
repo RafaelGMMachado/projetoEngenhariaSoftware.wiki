@@ -57,7 +57,7 @@
 <details>
 <summary>Andrias Matheus
 ## Editar detalhes da máquina
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Meus_Computadores_Andrias.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Meus_Computadores_Andrias.png)
 </summary>
 
 ## Detalhes do Computador
