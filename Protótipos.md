@@ -82,4 +82,12 @@ Por: Fernando Shiraishi
 
 <details>
 <summary>Cancela Agendamento</summary>
+</details> 
+
+<details>
+<summary>Avaliar Máquina</summary>
+</details>
+
+<details>
+<summary>Alterar Detalhes do Usuário</summary>
 </details>
