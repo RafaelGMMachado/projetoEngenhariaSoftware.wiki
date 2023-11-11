@@ -1,5 +1,4 @@
 <details>
-
 <summary>Rafael Machado</summary>
 
 ## Alugar Computador
@@ -17,16 +16,26 @@ Por: Rafael Machado
 </details>
 
 
-
+<details>
+<summary>Andrias Matheus</summary>
 
 ## Detalhes do Computador
 ![Tela_DetalhesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_DetalhesComputador.png)
 Por: Andrias Matheus
 
+</details>
+
+
+<details>
+<summary>Andrias Matheus</summary>
 
 ## Especificações de Computador para Alocação
 ![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_EspecificacoesComputador.png)
 Por: Fernando Shiraishi
+
+</details>
+
+
 
 
 ## Tela Agendamento
