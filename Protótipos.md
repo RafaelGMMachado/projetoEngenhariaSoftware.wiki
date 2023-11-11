@@ -21,7 +21,7 @@ Por: Rafael Machado
 
 </details>
 
-
+### Andrias Matheus
 <details>
 <summary>Andrias Matheus</summary>
 
@@ -31,9 +31,9 @@ Por: Andrias Matheus
 
 </details>
 
-
+### Fernando Shiraishi
 <details>
-<summary>Andrias Matheus</summary>
+<summary>Fernando Shiraishi</summary>
 
 ## Especificações de Computador para Alocação
 ![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_EspecificacoesComputador.png)
