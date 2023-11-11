@@ -29,5 +29,5 @@ Por: Fernando Shiraishi
 ![Tela_DetalhesMaquinaLocador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_DetalhesMaquinaLocador.png)
 
 
-## Tela Cadastro Máquina
+## Tela Usuário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Cadastro.png)
