@@ -14,15 +14,15 @@ Por: Fernando Shiraishi
 
 
 ## Tela Agendamento
-![Tela_Agendamentos](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Agendamentos.png)
+![Tela_Agendamentos](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_ConsultaAlocacoes.png)
 
 
 ## Tela Agendamento Locador
 ![Tela_AgendamentosLocador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_AgendamentosLocador.png)
 
 
-## Tela Inicial Locador
-![Tela_InicialLocador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_InicialLocador.png)
+## Computadores Locador
+![Tela_InicialLocador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_ComputadoresLocador.png)
 
 
 ## Tela Detalhes Máquina Locador
