@@ -79,3 +79,7 @@ Por: Fernando Shiraishi
 <details>
 <summary>Editar Detalhes da Máquina</summary>
 </details>
+
+<details>
+<summary>Cancela Agendamento</summary>
+</details>
