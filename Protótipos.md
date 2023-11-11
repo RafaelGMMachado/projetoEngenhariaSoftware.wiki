@@ -91,3 +91,11 @@ Por: Fernando Shiraishi
 <details>
 <summary>Alterar Detalhes do Usuário</summary>
 </details>
+
+<details>
+<summary>Ver Agendamentos (Locador)</summary>
+</details>
+
+<details>
+<summary>Ver Agendamentos (Locatário)</summary>
+</details>
