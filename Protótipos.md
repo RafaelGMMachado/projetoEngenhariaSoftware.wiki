@@ -1,22 +1,22 @@
 <details>
 
-### <summary>Rafael Machado</summary>
-
-### You can add a header
-
-You can add text within a collapsed section. 
-
-You can add an image or a code block, too.
-
-```ruby
-   puts "Hello World"
-```
-
-</details>
+<summary>Rafael Machado</summary>
 
 ## Alugar Computador
 ![Tela_AlugarComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_AlugarComputador.png)
 Por: Rafael Machado
+
+## Tela Home Locador
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocador.png)
+Por: Rafael Machado
+
+## Tela Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocatario.png)
+Por: Rafael Machado
+
+</details>
+
+
 
 
 ## Detalhes do Computador
@@ -50,10 +50,4 @@ Por: Fernando Shiraishi
 
 ###
 
-## Tela Home Locador
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocador.png)
-Por: Rafael Machado
 
-## Tela Home Locatário
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocatario.png)
-Por: Rafael Machado
