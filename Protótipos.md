@@ -1,6 +1,6 @@
 <details>
 
-<summary>Rafael Machado</summary>
+<summary>### Rafael Machado</summary>
 
 ### You can add a header
 
