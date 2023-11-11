@@ -36,6 +36,15 @@ Por: Fernando Shiraishi
 </details>
 
 
+### Teste
+<details>
+
+## Tela Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocatario.png)
+Por: Rafael Machado
+
+</details>
+
 
 
 ## Tela Agendamento
