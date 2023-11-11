@@ -2,23 +2,52 @@
 <details>
 <summary>Home</summary>
 
-## Alugar Computador
-![Tela_AlugarComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_AlugarComputador.png)
-
 ## Home Locador
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocador.png)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_Home1.png)
 
 ## Home Locatário
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_HomeLocatario.png)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_Home2.png)
 
 </details>
 
 <details>
 <summary>Agendar uso de Máquina</summary>
+
+## Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina1.png)
+
+## Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina2.png)
+
+## Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina3.png)
+
+## Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina4.png)
+
+## Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina5.png)
+
+## Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina6.png)
+
 </details>
 
 <details>
 <summary>Usar Máquina</summary>
+
+## Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_UsarMaquina1.png)
+
+## Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_UsarMaquina2.png)
+
+## Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_UsarMaquina3.png)
+
+## Home Locatário
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_UsarMaquina4.png)
+
 </details>
 
 
