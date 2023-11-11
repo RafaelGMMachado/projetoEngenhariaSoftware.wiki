@@ -64,3 +64,18 @@ Por: Fernando Shiraishi
 ###
 
 
+<details>
+<summary>Disponibilizar Máquina Para Locação</summary>
+</details>
+
+<details>
+<summary>Agendar uso de Máquina</summary>
+</details>
+
+<details>
+<summary>Usar Máquina</summary>
+</details>
+
+<details>
+<summary>Editar Detalhes da Máquina</summary>
+</details>
