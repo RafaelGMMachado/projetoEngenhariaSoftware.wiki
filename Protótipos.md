@@ -21,6 +21,8 @@ Por: Rafael Machado
 
 </details>
 
+***
+
 ### Andrias Matheus
 <details>
 <summary>Andrias Matheus</summary>
@@ -30,6 +32,8 @@ Por: Rafael Machado
 Por: Andrias Matheus
 
 </details>
+
+***
 
 ### Fernando Shiraishi
 <details>
