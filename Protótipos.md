@@ -99,6 +99,7 @@ Por: Fernando Shiraishi
 </details>
 <details>
 <summary>Tela Agendamento Locador</summary>
+
 ## Agendamento Locador
 
 ![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Agendamentos_Locador_Fernando.png)
@@ -107,6 +108,7 @@ Por: Fernando Shiraishi
 
 <details>
 <summary>Telas Alterar Detalhes de conta</summary>
+
 ## Alterar Detalhes de conta
 
 ![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Alterar_Detalhes1_Fernando.png)
