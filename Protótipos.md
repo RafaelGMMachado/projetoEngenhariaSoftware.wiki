@@ -96,6 +96,25 @@ Por: Andrias Matheus
 ![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_EspecificacoesComputador.png)
 Por: Fernando Shiraishi
 
+## Agendamento Locador
+!Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Agendamentos_Locador_Fernando.png)
+
+## Alterar Detalhes de conta
+!Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Alterar_Detalhes1_Fernando.png)
+
+!Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Alterar_Detalhes2_Fernando.png)
+
+!Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Alterar_Detalhes3_Fernando.png)
+
+## Disponibiliza Máquina Locação
+!Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao1_Fernando.png)
+
+!Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao2_Fernando.png)
+
+!Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao3_Fernando.png)
+
+!Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao4_Fernando.png)
+
 </details>
 
 
