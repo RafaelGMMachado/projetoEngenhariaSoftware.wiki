@@ -59,6 +59,11 @@
 
 ## Editar detalhes da máquina
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Meus_Computadores_Andrias.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/2_Detalhes_Andrias.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/3_Edicao_de_Maquinas_Andrias.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/4_Message_aprovada_Andrias.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/5_Message_reprovada_Andrias.jpg)
+
 
 ## Detalhes do Computador
 ![Tela_DetalhesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_DetalhesComputador.png)
