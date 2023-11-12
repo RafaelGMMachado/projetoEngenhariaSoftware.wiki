@@ -72,6 +72,11 @@
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/4_Message_aprovada_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/5_Message_aprovada_Andrias.jpg)
 
+## Cancelamento de agendamento (locatário)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Cancelamento_Agendamento_Locatario.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/2_Cancelamento_Agendamento_Locatario.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/3_Cancelamento_Agendamento_Locatario.jpg)
+
 
 ## Detalhes do Computador
 ![Tela_DetalhesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_DetalhesComputador.png)
