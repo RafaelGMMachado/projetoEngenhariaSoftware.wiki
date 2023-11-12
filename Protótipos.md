@@ -100,18 +100,18 @@ Por: Fernando Shiraishi
 <details>
 <summary>Tela Agendamento Locador</summary>
 ## Agendamento Locador
-![Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Agendamentos_Locador_Fernando.png)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Agendamentos_Locador_Fernando.png)
 
 </details>
 
 <details>
 <summary>Telas Alterar Detalhes de conta</summary>
 ## Alterar Detalhes de conta
-![Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Alterar_Detalhes1_Fernando.png)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Alterar_Detalhes1_Fernando.png)
 
-![Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Alterar_Detalhes2_Fernando.png)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Alterar_Detalhes2_Fernando.png)
 
-![Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Alterar_Detalhes3_Fernando.png)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Alterar_Detalhes3_Fernando.png)
 
 
 </details>
@@ -120,13 +120,13 @@ Por: Fernando Shiraishi
 <summary>Telas Disponibiliza Máquina Locação</summary>
 
 ## Disponibiliza Máquina Locação
-![Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao1_Fernando.png)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao1_Fernando.png)
 
-![Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao2_Fernando.png)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao2_Fernando.png)
 
-![Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao3_Fernando.png)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao3_Fernando.png)
 
-![Tela_EspecificacoesComputador]https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao4_Fernando.png)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao4_Fernando.png)
 
 </details>
 
