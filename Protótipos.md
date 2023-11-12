@@ -69,6 +69,9 @@
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/2_Detalhes_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/3.1_Agenda_Da_Maquina_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/3.2_Agenda_da_Maquina_Andrias.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/4_Message_aprovada_Andrias.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/5_Message_aprovada_Andrias.jpg)
+
 
 ## Detalhes do Computador
 ![Tela_DetalhesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_DetalhesComputador.png)
