@@ -77,6 +77,8 @@
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/2_Cancelamento_Agendamento_Locatario.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/3_Cancelamento_Agendamento_Locatario.jpg)
 
+## Notificações (locador e locatário)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Cancelamento_Agendamento_Locatario.jpg)
 
 ## Detalhes do Computador
 ![Tela_DetalhesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_DetalhesComputador.png)
