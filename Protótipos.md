@@ -13,17 +13,17 @@
 <details>
 <summary>Agendar uso de Máquina</summary>
 
-## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina1.png)
+Nessa tela, o locatário verifica as máquinas disponíveis e escolhe a que quer alugar
 
-## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina2.png)
+Nessa tela, o locatário vê as informações específicas da máquina selecionada
 
-## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina3.png)
+Nessa tela, o locatário seleciona os períodos em que deseja alugar a máquina
 
-## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina4.png)
+Nessa tela, o locatário efetua o pagamento da reserva de alocação
 
 ## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina5.png)
