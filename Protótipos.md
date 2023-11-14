@@ -25,11 +25,11 @@ Nessa tela, o locatário seleciona os períodos em que deseja alugar a máquina
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina4.png)
 Nessa tela, o locatário efetua o pagamento da reserva de alocação
 
-## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina5.png)
+Mensagem de aviso caso o agendamento seja bem sucedido
 
-## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_AgendarMaquina6.png)
+Mensagem de aviso caso o locador recuse o agendamento. Outros avisos, como de esgotamento do tempo de pagamento vão ser colocados na tela de notificações.
 
 </details>
 
