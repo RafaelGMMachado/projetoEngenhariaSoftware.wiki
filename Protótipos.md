@@ -36,17 +36,17 @@ Mensagem de aviso caso o locador recuse o agendamento. Outros avisos, como de es
 <details>
 <summary>Usar Máquina</summary>
 
-## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_UsarMaquina1.png)
+Tela que mostra os agendamentos do locatário. Quando está no período alocado, o botão "start" fica liberado para o locatário usar a máquina.
 
-## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_UsarMaquina2.png)
+Tela de espera para o locatário aguardar enquanto a máquina é preparada para uso.
 
-## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_UsarMaquina3.png)
+Exemplo de tela do locatário usando a máquina.
 
-## Home Locatário
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_UsarMaquina4.png)
+Tela de quando acaba o período de utilização da máquina.
 
 </details>
 
