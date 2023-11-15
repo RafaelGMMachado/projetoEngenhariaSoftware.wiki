@@ -13,7 +13,7 @@
 - [Dicionário de Dados](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Dicionário-de-Dados)
 ***
 - [Especificação | CSU0001](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificação-CSU001)
-- [Especificação | CSU0002](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificacoes2)
+- [Especificação | CSU0002](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU002)
 - [Especificação | CSU0003](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificacoes3)
 - [Especificação | CSU0004](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificacoes4)
 ***
