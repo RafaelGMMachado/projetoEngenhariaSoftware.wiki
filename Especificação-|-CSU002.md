@@ -21,5 +21,7 @@ Por: Fernando Shiraishi
 ~~~
 
 ### Fluxo alternativo
+~~~
 2.1 O locador não confirma as características da máquina;
 2.1.2 O software notifica que a máquina não foi cadastrada.
+~~~
