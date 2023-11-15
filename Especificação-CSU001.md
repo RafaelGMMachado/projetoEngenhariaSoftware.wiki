@@ -50,8 +50,13 @@ Rafael G.M. Machado | 22.221.052-8
 3. A plataforma analisa as alterações e mostra mensagem de status da alteração.
 ~~~
 
-### Fluxo Alternativo
+### Fluxo de Exceção
 ~~~
 2.1 - O locador/locatário não confirma as alterações realizadas;
 2.1.2 - O software avisa o locador/locatário que não foi possível realizar a alteração.
+~~~
 
+### Fluxo Alternativo
+~~~
+Não há fluxo alternativo.
+~~~
