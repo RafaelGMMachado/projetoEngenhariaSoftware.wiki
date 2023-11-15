@@ -20,11 +20,6 @@
 
 ### Fluxo Alternativo
 ~~~
-Não há fluxo alternativo.
-~~~
-
-### Fluxo de Exceção:
-~~~
 3.1 O locador não confirma as alterações realizadas;
 3.1.1 O software notifica o locador que as alterações não foram realizadas.
 ~~~
