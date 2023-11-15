@@ -55,7 +55,7 @@ Tela de quando acaba o período de utilização da máquina.
 
 ### Andrias Matheus
 <details>
-<summary>Editar deltalhes da máquina</summary>
+<summary>Editar detalhes da máquina</summary>
 
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Meus_Computadores_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/2_Detalhes_Andrias.jpg)
@@ -65,9 +65,7 @@ Tela de quando acaba o período de utilização da máquina.
 </details>
 
 <details>
-
 <summary>Visualizar agenda</summary>
-## Visualizar agenda
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Meus_Computadores_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/2_Detalhes_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/3.1_Agenda_Da_Maquina_Andrias.jpg)
