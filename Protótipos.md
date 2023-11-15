@@ -88,6 +88,7 @@ Tela de quando acaba o período de utilização da máquina.
 
 <details>
 <summary>Cancelamento de agendamento (locatário)</summary>
+
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Cancelamento_Agendamento_Locatario_Andrias.jpg)
 
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/2_Cancelamento_Agendamento_Locatario_Andrias.jpg)
