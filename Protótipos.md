@@ -55,15 +55,18 @@ Tela de quando acaba o período de utilização da máquina.
 
 ### Andrias Matheus
 <details>
-<summary>Andrias Matheus</summary>
 
-## Editar detalhes da máquina
+<summary>Editar deltalhes da máquina</summary>
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Meus_Computadores_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/2_Detalhes_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/3_Edicao_de_Maquinas_Andrias.png)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/4_Message_aprovada_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/5_Message_reprovada_Andrias.jpg)
+</details>
 
+<details>
+
+<summary>Visualizar agenda</summary>
 ## Visualizar agenda
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Meus_Computadores_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/2_Detalhes_Andrias.jpg)
@@ -71,19 +74,23 @@ Tela de quando acaba o período de utilização da máquina.
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/3.2_Agenda_da_Maquina_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/4_Message_aprovada_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/5_Message_reprovada_Andrias.jpg)
+</details>
 
-## Cancelamento de agendamento (locatário)
+<details>
+<summary>Cancelamento de agendamento (locatário)</summary>
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Cancelamento_Agendamento_Locatario_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/2_Cancelamento_Agendamento_Locatario_Andrias.jpg)
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/3_Cancelamento_Agendamento_Locatario_Andrias.jpg)
+</details>
 
-## Notificações (locador e locatário)
+<details>
+<summary>Notificações (locador e locatário)</summary>
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Notificacoes_Andrias.jpg)
+</details>
 
-## Detalhes do Computador
+<details>
+<summary>Detalhes do Computador</summary>
 ![Tela_DetalhesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_DetalhesComputador.png)
-Por: Andrias Matheus
-
 </details>
 
 ***
