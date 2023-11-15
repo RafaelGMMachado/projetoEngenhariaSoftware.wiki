@@ -28,6 +28,7 @@ Não há fluxo alternativo.
 ~~~
 1. O locatário não confirma o cancelamento.
 1.2. A FARTech mantém o agendamento.
+~~~
 
 # Especificação CSU003 - Alterar detalhes da máquina
 
@@ -59,4 +60,5 @@ Não há fluxo alternativo.
 ~~~
 3.1 O locador não confirma as alterações realizadas;
 3.1.1 O software notifica o locador que as alterações não foram realizadas.
+~~~
 
