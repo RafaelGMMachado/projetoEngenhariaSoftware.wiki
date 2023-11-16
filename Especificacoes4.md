@@ -1,28 +1,33 @@
-# Especificação CSU004 - Altera Período de Disponibilidade
-|   	                | **CSU004 - Altera Período de Disponibilidade** |
-| ---	                | ---	                                         |
-| Atores                | Locatário                                      |	
-| Sumário   	        | Altera Período de Disponibilidade              |
-| Pré-Condições  	| FARTech exibirá a página de alteração de agenda|
-| Pós-Condições  	|                                       	 |
-| Ponto de Inclusão   	| Não há ponto de Inclusão  	                 |
-| Ponto de Extensão   	| Não há ponto de Extensão  	                 |
+# Especificação CSU004 - Agendar uso de máquina
+|   	                | **CSU004 - Agendar uso de máquina**                                      |
+| ---	                | ---	                                                                   |
+| Atores                | Locatário                                                                |	
+| Sumário   	        | Agendar uso de máquina                                                   |
+| Pré-Condições  	| Locatário deseja realizar o agendamento                                  |
+| Pós-Condições  	| O software informa o locatário e locador que o agendamento foi realizado |
+| Ponto de Inclusão   	| Não há ponto de Inclusão  	                                           |
+| Ponto de Extensão   	| Não há ponto de Extensão  	                                           |
 
---------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
 
 ### Fluxo Principal
 ~~~
-1. O locatário acessa a página de agendamentos e seleciona a máquina para alteração.
-2. O locatário verifica os horários disponíveis e confirma a alteração.
-3. A FARTech é notificada sobre a alteração de horário.
-~~~
-
-### Fluxo Alternativo
-~~~
-Não há fluxo alternativo.
+1. O locatário acessa página de locação e seleciona o computador;
+2. O locatário verifica os detalhes do computador anunciado;
+3. O locatário verifica a agenda do computador anunciado e seleciona a data e período que deseja fazer uso da máquina;
+4. O locatário informa os dados bancários e confirma o agendamento;
+5. O locador é notificado e aprova o agendamento;
+6. O locatário recebe a notificação do agendamento.
 ~~~
 
 ### Fluxo de Excessão
 ~~~
-1. O locatário não confirma a alteração de agendamento.
-1.2. A FARTech mantém o agendamento anterior.
+4.1. O locatário não confirma o agendamento/pagamento;
+4.1.1. O locatário é notificado que o agendamento não foi realizado.
+~~~
+
+### Fluxo Alternativo
+~~~
+5.1. O locador não aceita o agendamento;
+5.1.1. O locatário é notificado que o locador não aceitou o agendamento.
+~~~
