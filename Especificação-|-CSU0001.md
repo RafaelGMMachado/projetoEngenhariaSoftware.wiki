@@ -1,7 +1,7 @@
 Por: Fernando Shiraishi
-# Especificação CSU001 - Alterar detalhes da conta
+# Especificação CSU0001 - Alterar detalhes da conta
 
-|   	                | **CSU001 - Alterar detalhes da conta** 	|
+|   	                | **CSU0001 - Alterar detalhes da conta** 	|
 | ---	                | ---	                                        |
 | Atores                | Locador e Locatário                           |	
 | Sumário   	        | Alterar detalhes da conta      	        |
