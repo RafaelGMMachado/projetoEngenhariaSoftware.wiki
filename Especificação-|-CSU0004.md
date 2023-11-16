@@ -1,6 +1,6 @@
 Por: Rafael Machado | 22.221.052-8
-# Especificação CSU004 - Agendar uso de máquina
-|   	                | **CSU004 - Agendar uso de máquina**                                      |
+# Especificação CSU0004 - Agendar uso de máquina
+|   	                | **CSU0004 - Agendar uso de máquina**                                      |
 | ---	                | ---	                                                                   |
 | Atores                | Locatário                                                                |	
 | Sumário   	        | Agendar uso de máquina                                                   |
