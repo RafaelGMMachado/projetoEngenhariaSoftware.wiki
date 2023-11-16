@@ -21,12 +21,16 @@
 6. Máquina ficará disponível na data do agendamento.
 ~~~
 
-### Fluxo Alternativo
+### Fluxo de Exceção
 ~~~
 4.1 - O locatário não paga a entrada da reserva;
 4.1.2 - O software avisa o locatário que a reserva não foi realizada.
 ~~~
 
+### Fluxo Alternativo
+~~~
+Não há fluxo alternativo.
+~~~
 Rafael G.M. Machado | 22.221.052-8
 
 
