@@ -1,3 +1,4 @@
+Por: Andrias Matheus | 22.221.030-4
 # Especificação CSU003 - Alterar detalhes da máquina
 
 |   	                | **CSU003 - Alterar detalhes da máquina**      |
