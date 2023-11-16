@@ -17,7 +17,7 @@
 - [Especificação | CSU0003](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%B5es-%7C-CSU003-Alterar-detalhes-da-m%C3%A1quina)
 - [Especificação | CSU0004](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificacoes4)
 - [Especificação | CSU0005](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/CSU005-%E2%80%90-Alterar-agendamento)
-- [Especificação | CSU0006](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificacoes4)
+- [Especificação | CSU0006](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/CSU006-%E2%80%90-Usar-m%C3%A1quina)
 - [Especificação | CSU0007](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/CSU007-%E2%80%90-Verificar-notifica%C3%A7%C3%B5es
 
 
