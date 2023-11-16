@@ -1,6 +1,6 @@
-Por: Rafael Machado
-# Especificação CSU006 - Usar máquina
-|   	                | **CSU006 - Usar máquina**                                                |
+Por: Rafael Machado | 22.221.052-8
+# Especificação CSU0006 - Usar máquina
+|   	                | **CSU0006 - Usar máquina**                                               |
 | ---	                | ---	                                                                   |
 | Atores                | Locatário                                                                |	
 | Sumário   	        | Alterar agendamento                                                      |
