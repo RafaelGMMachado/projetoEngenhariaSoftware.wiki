@@ -25,10 +25,12 @@ Por: Rafael Machado | 22.221.052-8
 ~~~
 4.1. O locatário não confirma o agendamento/pagamento;
 4.1.1. O locatário é notificado que o agendamento não foi realizado.
+4.1.2. Retorna para o passo 1 do fluxo principal.
 ~~~
 
 ### Fluxo Alternativo
 ~~~
 5.1. O locador não aceita o agendamento;
 5.1.1. O locatário é notificado que o locador não aceitou o agendamento.
+5.1.2. Retorna para o passo 1 do fluxo principal.
 ~~~
