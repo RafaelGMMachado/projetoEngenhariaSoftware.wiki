@@ -1,6 +1,6 @@
 Por: Andrias Matheus | 22.221.030-4
-# Especificação CSU005 - Alterar agendamento
-|   	                | **CSU005 - Alterar agendamento**                                         |
+# Especificação CSU0005 - Alterar agendamento
+|   	                | **CSU0005 - Alterar agendamento**                                         |
 | ---	                | ---	                                                                   |
 | Atores                | Locador e Locatário                                                      |	
 | Sumário   	        | Alterar agendamento                                                      |
