@@ -4,10 +4,13 @@
 2. Locatário: Usuários que desejam alocar uma máquina para uso.
 
 ### Casos de Uso
-CSU-1. Aluga uma maquina          
-CSU-2. Altera Período de disponibilidade das suas máquinas                         
-CSU-3. Realiza pagamento                
-CSU-4. Utiliza o serviço                     
+CSU-1. Altera detalhes da conta          
+CSU-2. Disponibilizar máquina para locação                         
+CSU-3. Altera detalhes da máquina                
+CSU-4. Agendar uso de máquina
+CSU-5. Alterar agendamento
+CSU-6. Usar máquina  
+CSU-7. Verificar notificações                         
 
 ***
 
@@ -15,30 +18,54 @@ CSU-4. Utiliza o serviço
 
 || CSU-01 |
 | ---|--- |
-|Ator | Locatário |
-|Casos de uso| Aluga uma maquina |
-|Descrição| O locatário pode solicitar um aluguel de uma maquina. |
+|Ator | Locatário/Locador |
+|Casos de uso| Altera detalhes da conta |
+|Descrição| Tanto o locatário como o locador pode alterar detalhes de sua conta(nome,e-mail,etc). |
 
 ***
 
 || CSU-02 |
 |---|---|
 | Ator | Locador |
-| Casos de uso | Altera Período de disponibilidade das suas máquinas |
-| Descrição | O locador pode alterar o período de disponibilidade das suas máquinas. |
+| Casos de uso | Disponibiliza máquina para locação |
+| Descrição | O locador pode disponibilizar uma máquina para que seja alocada. |
 
 ***
 
 || CSU-03 |
 | ---|--- |
 | Ator | Locador |
-| Casos de uso | Disponibiliza máquina para alocação |
-| Descrição | O locador faz a disponibilização de uma maquina para que seja alugada. | 
+| Casos de uso | Altera detalhes da máquina |
+| Descrição | O locador pode alterar os detalhes que a máquina possui. | 
+
+***
+
+|| CSU-04 |
+|---|---|
+| Ator | Locatário |
+|Casos de uso | Agendar uso da máquina |
+| Descrição | O locatário pode realizar o agendamento para utilizar uma máquina disponível.|
 
 ***
 
 || CSU-05 |
 |---|---|
+| Ator | Locatário/Locador |
+|Casos de uso | Alterar agendamento |
+| Descrição | O locador pode alterar os datas que a maquina está disponível e o locatário a data que deseja usar a máquina.|
+
+***
+
+|| CSU-06 |
+|---|---|
 | Ator | Locatário |
-|Casos de uso | Cancelar alocação |
-| Descrição | Caso o locatário não queira mais realizar o aluguel da maquina, ele pode cancelar a alocação da mesma.|
+|Casos de uso | Usar máquina |
+| Descrição | O locatário pode utilizar a maquina que alugou.|
+
+***
+
+|| CSU-07 |
+|---|---|
+| Ator | Locatário/Locador |
+|Casos de uso | Verificar notificações |
+| Descrição | Tanto o locatário quanto o locador podem verificar notificações existentes.|
