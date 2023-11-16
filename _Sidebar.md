@@ -13,8 +13,8 @@
 - [Dicionário de Dados](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Dicionário-de-Dados)
 ***
 - [Especificação | CSU0001](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificação-CSU001)
-- [Especificação | CSU0002](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU002)
-- [Especificação | CSU0003](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%B5es-%7C-CSU003-Alterar-detalhes-da-m%C3%A1quina)
+- [Especificação | CSU0002](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0002)
+- [Especificação | CSU0003](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0003)
 - [Especificação | CSU0004](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0004)
 - [Especificação | CSU0005](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0005)
 - [Especificação | CSU0006](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/CSU006-%E2%80%90-Usar-m%C3%A1quina)
