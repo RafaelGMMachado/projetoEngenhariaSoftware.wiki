@@ -1,4 +1,4 @@
-Por: Rafael Machado
+Por: Rafael Machado | 22.221.052-8
 # Especificação CSU004 - Agendar uso de máquina
 |   	                | **CSU004 - Agendar uso de máquina**                                      |
 | ---	                | ---	                                                                   |
