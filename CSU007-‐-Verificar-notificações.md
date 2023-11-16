@@ -1,3 +1,4 @@
+Por: Andrias Matheus | 22.221.030-4
 # Especificação CSU007 - Verificar notificações
 |   	                | **CSU007 - Verificar notificações**                                      |
 | ---	                | ---	                                                                   |
