@@ -1,7 +1,7 @@
 Por: Andrias Matheus | 22.221.030-4
-# Especificação CSU003 - Alterar detalhes da máquina
+# Especificação CSU0003 - Alterar detalhes da máquina
 
-|   	                | **CSU003 - Alterar detalhes da máquina**      |
+|   	                | **CSU0003 - Alterar detalhes da máquina**      |
 | ---	                | ---	                                        |
 | Atores                | Locador                                       |	
 | Sumário   	        | Alterar detalhes da máquina                   |
