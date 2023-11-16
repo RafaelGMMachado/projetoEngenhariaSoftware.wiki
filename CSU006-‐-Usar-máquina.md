@@ -1,3 +1,4 @@
+Por: Rafael Machado
 # Especificação CSU006 - Usar máquina
 |   	                | **CSU006 - Usar máquina**                                                |
 | ---	                | ---	                                                                   |
@@ -14,7 +15,8 @@
 ~~~
 1. O locatário acessa página de agendamentos e seleciona a reserva;
 2. O locatário seleciona para iniciar o uso da máquina;
-3. O software prepara e inicia o ambiente.
+3. O software prepara e inicia o ambiente;
+4. O software disponibiliza a avaliação do uso da máquina para o locatário.
 ~~~
 
 ### Fluxo de Exceção
