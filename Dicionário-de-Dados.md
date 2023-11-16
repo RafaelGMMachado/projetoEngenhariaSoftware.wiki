@@ -7,8 +7,8 @@
 CSU-1. Altera detalhes da conta          
 CSU-2. Disponibilizar máquina para locação                         
 CSU-3. Altera detalhes da máquina                
-CSU-4. Agendar uso de máquina
-CSU-5. Alterar agendamento
+CSU-4. Agendar uso de máquina           
+CSU-5. Alterar agendamento                     
 CSU-6. Usar máquina  
 CSU-7. Verificar notificações                         
 
