@@ -1,3 +1,4 @@
+Por: Rafael Machado
 # Especificação CSU004 - Agendar uso de máquina
 |   	                | **CSU004 - Agendar uso de máquina**                                      |
 | ---	                | ---	                                                                   |
