@@ -20,8 +20,13 @@ Por: Fernando Shiraishi
 4. O software notifica o locador que a máquina foi adicionada com sucesso.
 ~~~
 
-### Fluxo alternativo
+### Fluxo de Exceção
 ~~~
 2.1 O locador não confirma as características da máquina;
 2.1.2 O software notifica que a máquina não foi cadastrada.
+~~~
+
+### Fluxo Alternativo
+~~~
+Não há fluxo alternativo.
 ~~~
