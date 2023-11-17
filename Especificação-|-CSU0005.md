@@ -1,11 +1,11 @@
 Por: Andrias Matheus | 22.221.030-4
-# Especificação CSU0005 - Alterar agendamento
-|   	                | **CSU0005 - Alterar agendamento**                                        |
+# Especificação CSU0005 - Alterar/visualizar agendamento
+|   	                | **CSU0005 - Alterar/visualizar agendamento**                             |
 | ---	                | ---	                                                                   |
-| Atores                | Locatário                                                                |	
+| Atores                | Locador                                                                  |	
 | Sumário   	        | Alterar agendamento                                                      |
-| Pré-Condições  	| Locador/locatário deseja(m) alterar o agendamento                        |
-| Pós-Condições  	| O software informa o locatário e locador que a alteração foi realizada   |
+| Pré-Condições  	| Possuir reservas ativas                                                  |
+| Pós-Condições  	| O agendamento é alterado                                                 |
 | Ponto de Inclusão   	| Não há ponto de Inclusão  	                                           |
 | Ponto de Extensão   	| Não há ponto de Extensão  	                                           |
 
@@ -13,15 +13,15 @@ Por: Andrias Matheus | 22.221.030-4
 
 ### Fluxo Principal
 ~~~
-1. O locador/locatário acessa página de agendamentos e seleciona a reserva;
-2. O locador/locatário altera o agendamento desejado;
-3. O software notifica o locador/locatário que a alteração foi realizada.
+1. O locador acessa agendamentos;
+2. O sistema exibe as reservas;
+3. O locador altera a reserva desejada;
+3. O sistema notifica o locatário que a alteração foi realizada.
 ~~~
 
 ### Fluxo de Exceção
 ~~~
-2.1. O locador/locatário não confirma a alteração;
-2.1.1. O software mantém o agendamento anterior.
+Não há fluxo de exceção.
 ~~~
 
 ### Fluxo Alternativo
