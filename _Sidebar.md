@@ -19,7 +19,7 @@
 - [Especificação | CSU0005](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0005)
 - [Especificação | CSU0006](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0006)
 - [Especificação | CSU0007](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0007)
-
+- [Especificação | CSU0008](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especificação-%7C-CSU0008)
 
 ***
 - [Diagrama de Domínio](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Diagrama-de-Dom%C3%ADnio)
