@@ -21,11 +21,11 @@ Por: Fernando Shiraishi
 ### Fluxo de Exceção
 ~~~
 2.1. O sistema verifica informações inválidas;
-2.1.2. O locador/locatário é informado.
+2.1.1. O locador/locatário é informado.
 ~~~
 
 ### Fluxo Alternativo
 ~~~
 2.1. O locador/locatário não confirma as alterações realizadas;
-2.1.2. O sistema avisa o locador/locatário que não foi possível realizar a alteração.
+2.1.1. O sistema avisa o locador/locatário que não foi possível realizar a alteração.
 ~~~
