@@ -1,8 +1,8 @@
 Por: Andrias Matheus | 22.221.030-4
 # Especificação CSU0005 - Alterar agendamento
-|   	                | **CSU0005 - Alterar agendamento**                                         |
+|   	                | **CSU0005 - Alterar agendamento**                                        |
 | ---	                | ---	                                                                   |
-| Atores                | Locador e Locatário                                                      |	
+| Atores                | Locatário                                                                |	
 | Sumário   	        | Alterar agendamento                                                      |
 | Pré-Condições  	| Locador/locatário deseja(m) alterar o agendamento                        |
 | Pós-Condições  	| O software informa o locatário e locador que a alteração foi realizada   |
