@@ -14,19 +14,19 @@ Por: Fernando Shiraishi
 
 ### Fluxo Principal
 ~~~
-1. O locador seleciona para adicionar novo computador;
-2. O locador informa as características da máquina;
+1. O locador informa as características da máquina;
+2. O sistema valida as informações e retorna status;
 3. O locador informa a agenda da máquina;
-4. O software notifica o locador que a máquina foi adicionada com sucesso.
+4. O sistema valida as informações e retorna status.
 ~~~
 
 ### Fluxo de Exceção
 ~~~
-2.1 O locador não confirma as características da máquina;
-2.1.2 O software notifica que a máquina não foi cadastrada.
+
 ~~~
 
 ### Fluxo Alternativo
 ~~~
-Não há fluxo alternativo.
+2.1 O locador não confirma as características da máquina;
+2.1.2 O software notifica que a máquina não foi cadastrada.
 ~~~
