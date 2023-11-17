@@ -13,8 +13,8 @@ Por: Andrias Matheus | 22.221.030-4
 
 ### Fluxo Principal
 ~~~
-1. O locatário/locatário acessa página de notificações;
-2. O software informa todas as notificações registradas com data e hora.
+1. O locador/locatário acessa notificações;
+2. O sistema exibe todas as notificações registradas com data e hora.
 ~~~
 
 ### Fluxo de Exceção
