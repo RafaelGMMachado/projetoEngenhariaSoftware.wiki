@@ -1,11 +1,11 @@
 Por: Rafael Machado | 22.221.052-8
 # Especificação CSU0004 - Agendar uso de máquina
-|   	                | **CSU0004 - Agendar uso de máquina**                                      |
+|   	                | **CSU0004 - Agendar uso de máquina**                                     |
 | ---	                | ---	                                                                   |
 | Atores                | Locatário                                                                |	
 | Sumário   	        | Agendar uso de máquina                                                   |
-| Pré-Condições  	| Locatário deseja realizar o agendamento                                  |
-| Pós-Condições  	| O software informa o locatário e locador que o agendamento foi realizado |
+| Pré-Condições  	| Possuir conta cadastrada no sistema                                      |
+| Pós-Condições  	| A reserva é realizada                                                    |
 | Ponto de Inclusão   	| Não há ponto de Inclusão  	                                           |
 | Ponto de Extensão   	| Não há ponto de Extensão  	                                           |
 
@@ -13,24 +13,23 @@ Por: Rafael Machado | 22.221.052-8
 
 ### Fluxo Principal
 ~~~
-1. O locatário acessa página de locação e seleciona o computador;
-2. O locatário verifica os detalhes do computador anunciado;
-3. O locatário verifica a agenda do computador anunciado e seleciona a data e período que deseja fazer uso da máquina;
-4. O locatário informa os dados bancários e confirma o agendamento;
-5. O locador é notificado e aprova o agendamento;
-6. O locatário recebe a notificação do agendamento.
+1. O sistema exibe as máquinas disponíveis para reserva;
+2. O locatário escolhe a máquina;
+3. O sistema exibe agenda da máquina escolhida;
+4. O locatário escolhe data e período de reserva;
+5. O sistema solicita dados bancários;
+6. O locatário confirma reserva;
+7. O sistema notifica o locatário o status da reserva.
 ~~~
 
-### Fluxo de Excessão
+### Fluxo de Exceção
 ~~~
-4.1. O locatário não confirma o agendamento/pagamento;
-4.1.1. O locatário é notificado que o agendamento não foi realizado.
-4.1.2. Retorna para o passo 1 do fluxo principal.
+5.1. O sistema verifica informações inválidas de pagamento;
+5.1.1. A reserva não é realizada.
 ~~~
 
 ### Fluxo Alternativo
 ~~~
-5.1. O locador não aceita o agendamento;
-5.1.1. O locatário é notificado que o locador não aceitou o agendamento.
-5.1.2. Retorna para o passo 1 do fluxo principal.
+7.1. O locatário é notificado que o locador não aceitou o agendamento.
+7.1.1. Retorna para o passo 1 do fluxo principal.
 ~~~
