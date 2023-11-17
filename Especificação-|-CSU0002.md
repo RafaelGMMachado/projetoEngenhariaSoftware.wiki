@@ -23,9 +23,9 @@ Por: Fernando Shiraishi
 ### Fluxo de Exceção
 ~~~
 2.1. O sistema verifica informações inválidas;
-2.1.2. A máquina não é adicionada ao sistema;
+2.1.1. A máquina não é adicionada ao sistema;
 4.1. O sistema verifica informações inválidas;
-4.1.2. A máquina não é disponibilizada para reserva;
+4.1.1. A máquina não é disponibilizada para reserva;
 ~~~
 
 ### Fluxo Alternativo
