@@ -14,18 +14,18 @@ Por: Fernando Shiraishi
 
 ### Fluxo Principal
 ~~~
-1. O software mostra os detalhes da conta;
-2. O locador/locatário altera o que deseja e confirma alterações;
-3. A plataforma analisa as alterações e mostra mensagem de status da alteração.
+1. O locador/locatário altera o que deseja na conta;
+2. O sistema analisa as alterações e mostra status da alteração.
 ~~~
 
 ### Fluxo de Exceção
 ~~~
-2.1 - O locador/locatário não confirma as alterações realizadas;
-2.1.2 - O software avisa o locador/locatário que não foi possível realizar a alteração.
+2.1 - O sistema verifica informações inválidas;
+2.1.2 - O locador/locatário é informado.
 ~~~
 
 ### Fluxo Alternativo
 ~~~
-Não há fluxo alternativo.
+2.1 - O locador/locatário não confirma as alterações realizadas;
+2.1.2 - O sistema avisa o locador/locatário que não foi possível realizar a alteração.
 ~~~
