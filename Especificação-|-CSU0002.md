@@ -5,8 +5,8 @@ Por: Fernando Shiraishi
 | ---	                | ---	                                            |
 | Atores                | Locador                                           |	
 | Sumário   	        | Disponibilizar máquina para locação               |
-| Pré-Condições  	| FARTech exibirá a página de disponibilização 	    |
-| Pós-Condições  	| FARTech registra a máquina e a disponibiliza	    |
+| Pré-Condições  	| O locador deve estar cadastrado no sistema  	    |
+| Pós-Condições  	| Máquina fica disponível para reserva        	    |
 | Ponto de Inclusão   	| Não há ponto de Inclusão  	                    |
 | Ponto de Extensão   	| Não há ponto de Extensão  	                    |
 
@@ -22,11 +22,14 @@ Por: Fernando Shiraishi
 
 ### Fluxo de Exceção
 ~~~
-
+2.1. O sistema verifica informações inválidas;
+2.1.2. A máquina não é adicionada ao sistema;
+4.1. O sistema verifica informações inválidas;
+4.1.2. A máquina não é disponibilizada para reserva;
 ~~~
 
 ### Fluxo Alternativo
 ~~~
-2.1 O locador não confirma as características da máquina;
-2.1.2 O software notifica que a máquina não foi cadastrada.
+2.1. O locador não confirma as características da máquina;
+2.1.2. O software notifica que a máquina não foi cadastrada.
 ~~~
