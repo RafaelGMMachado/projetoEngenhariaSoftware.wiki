@@ -70,7 +70,7 @@ Tela de quando acaba o período de utilização da máquina.
 </details>
 
 <details>
-<summary>Alterar/Visualizar agenda</summary>
+<summary>Alterar/Visualizar agenda (locador)</summary>
 
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/1_Meus_Computadores_Andrias.jpg)
 
