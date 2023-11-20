@@ -1,11 +1,11 @@
-Por: Rafael Machado | 22.221.052-8
-# Especificação CSU0004 - Agendar uso de máquina
-|   	                | **CSU0004 - Agendar uso de máquina**                                     |
+Por: Andrias Matheus | 22.221.030-4
+# Especificação CSU0004 - Altera agenda
+|   	                | **CSU0004 - Altera agenda**                                              |
 | ---	                | ---	                                                                   |
 | Atores                | Locatário                                                                |	
-| Sumário   	        | Agendar uso de máquina                                                   |
-| Pré-Condições  	| Possuir conta cadastrada no sistema                                      |
-| Pós-Condições  	| A reserva é realizada                                                    |
+| Sumário   	        | Alterar agendamento                                                      |
+| Pré-Condições  	| Possuir reservas ativas                                                  |
+| Pós-Condições  	| O agendamento é alterado                                                 |
 | Ponto de Inclusão   	| Não há ponto de Inclusão  	                                           |
 | Ponto de Extensão   	| Não há ponto de Extensão  	                                           |
 
@@ -13,23 +13,18 @@ Por: Rafael Machado | 22.221.052-8
 
 ### Fluxo Principal
 ~~~
-1. O sistema exibe as máquinas disponíveis para reserva;
-2. O locatário escolhe a máquina;
-3. O sistema exibe agenda da máquina escolhida;
-4. O locatário escolhe data e período de reserva;
-5. O sistema solicita dados bancários;
-6. O locatário confirma reserva;
-7. O sistema notifica o locatário o status da reserva.
+1. O locatário acessa agendamentos;
+2. O sistema exibe as reservas;
+3. O locatário altera a reserva desejada;
+3. O sistema notifica o locatário que a alteração foi realizada.
 ~~~
 
 ### Fluxo de Exceção
 ~~~
-5.1. O sistema verifica informações inválidas de pagamento;
-5.1.1. A reserva não é realizada.
+Não há fluxo de exceção.
 ~~~
 
 ### Fluxo Alternativo
 ~~~
-7.1. O locatário é notificado que o locador não aceitou o agendamento.
-7.1.1. Retorna para o passo 1 do fluxo principal.
+Não há fluxo alternativo.
 ~~~
