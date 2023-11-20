@@ -23,3 +23,4 @@
 
 ***
 - [Diagrama de Domínio](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Diagrama-de-Dom%C3%ADnio)
+- [Sequência dos Casos de Uso]()
