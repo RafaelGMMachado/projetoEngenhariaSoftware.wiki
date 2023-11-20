@@ -1,35 +1,30 @@
-Por: Fernando Shiraishi
-# Especificação CSU0002 - Disponibilizar máquina para locação
+Por: Andrias Matheus | 22.221.030-4
+# Especificação CSU0002 - Alterar detalhes da máquina
 
-|   	                | **CSU0002 - Disponibilizar máquina para locação** |
-| ---	                | ---	                                            |
-| Atores                | Locador                                           |	
-| Sumário   	        | Disponibilizar máquina para locação               |
-| Pré-Condições  	| O locador deve estar cadastrado no sistema  	    |
-| Pós-Condições  	| Máquina fica disponível para reserva        	    |
-| Ponto de Inclusão   	| Não há ponto de Inclusão  	                    |
-| Ponto de Extensão   	| Não há ponto de Extensão  	                    |
-
+|   	                | **CSU0002 - Alterar detalhes da máquina**     |
+| ---	                | ---	                                        |
+| Atores                | Locador                                       |	
+| Sumário   	        | Alterar detalhes da máquina                   |
+| Pré-Condições  	| Ter máquina desatualizada no sistema          |
+| Pós-Condições  	| Máquina disponível para locação            	|
+| Ponto de Inclusão   	| Não há ponto de Inclusão  	                |
+| Ponto de Extensão   	| Não há ponto de Extensão  	                |
 --------------------------------------------------------------------------
 
 ### Fluxo Principal
 ~~~
-1. O locador informa as características da máquina;
-2. O sistema valida as informações e retorna status;
-3. O locador informa a agenda da máquina;
-4. O sistema valida as informações e retorna status.
+1. O locador realiza alteração;
+2. O sistema valida as informações alteradas e notifica o locador.
 ~~~
 
 ### Fluxo de Exceção
 ~~~
 2.1. O sistema verifica informações inválidas;
-2.1.1. A máquina não é adicionada ao sistema;
-4.1. O sistema verifica informações inválidas;
-4.1.1. A máquina não é disponibilizada para reserva;
+2.1.1. A(s) alteração(ões) não é(são) realizada(s).
 ~~~
 
 ### Fluxo Alternativo
 ~~~
-2.1. O locador não confirma as características da máquina;
-2.1.2. O software notifica que a máquina não foi cadastrada.
+2.1. O locador não confirma as alterações realizadas;
+2.1.1. O sistema notifica o locador que as alterações não foram realizadas.
 ~~~
