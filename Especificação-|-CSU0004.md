@@ -1,6 +1,6 @@
 Por: Andrias Matheus | 22.221.030-4
-# Especificação CSU0004 - Altera agenda
-|   	                | **CSU0004 - Altera agenda**                                              |
+# Especificação CSU0004 - Alterar agenda
+|   	                | **CSU0004 - Alterar agenda**                                             |
 | ---	                | ---	                                                                   |
 | Atores                | Locatário                                                                |	
 | Sumário   	        | Alterar agendamento                                                      |
