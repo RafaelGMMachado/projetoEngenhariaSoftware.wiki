@@ -2,7 +2,7 @@ Por: Andrias Matheus | 22.221.030-4
 # Especificação CSU0005 - Alterar/visualizar agendamento
 |   	                | **CSU0005 - Alterar/visualizar agendamento**                             |
 | ---	                | ---	                                                                   |
-| Atores                | Locador                                                                  |	
+| Atores                | Locatário                                                                |	
 | Sumário   	        | Alterar agendamento                                                      |
 | Pré-Condições  	| Possuir reservas ativas                                                  |
 | Pós-Condições  	| O agendamento é alterado                                                 |
@@ -13,9 +13,9 @@ Por: Andrias Matheus | 22.221.030-4
 
 ### Fluxo Principal
 ~~~
-1. O locador acessa agendamentos;
+1. O locatário acessa agendamentos;
 2. O sistema exibe as reservas;
-3. O locador altera a reserva desejada;
+3. O locatário altera a reserva desejada;
 3. O sistema notifica o locatário que a alteração foi realizada.
 ~~~
 
