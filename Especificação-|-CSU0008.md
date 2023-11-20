@@ -2,7 +2,7 @@ Por: Andrias Matheus | 22.221.030-4
 # Especificação CSU0008 - Cancelamento de agendamento
 |   	                | **CSU0008 - Cancelamento de agendamento**                                |
 | ---	                | ---	                                                                   |
-| Atores                | Locador                                                                  |	
+| Atores                | Locatário                                                                |	
 | Sumário   	        | Cancelamento de agendamento                                              |
 | Pré-Condições  	| Possuir reserva ativa                                                    |
 | Pós-Condições  	| A reserva é deletada do sistema                                          |
@@ -13,11 +13,11 @@ Por: Andrias Matheus | 22.221.030-4
 
 ### Fluxo Principal
 ~~~
-1. O locador acessa as reservas;
+1. O locatário acessa as reservas;
 2. O sistema exibe todas as reservas disponíveis;
-3. O locador seleciona o cancelamento de uma reserva;
+3. O locatário seleciona o cancelamento de uma reserva;
 4. O sistema informa a incorrência de multa por cancelamento;
-5. O locador confirma o cancelamento;
+5. O locatário confirma o cancelamento;
 6. O sistema deleta a reserva.
 ~~~
 
@@ -28,6 +28,6 @@ Não há fluxo de exceção.
 
 ### Fluxo Alternativo
 ~~~
-5.1. O locador não confirma o cancelamento da reserva;
+5.1. O locatário não confirma o cancelamento da reserva;
 5.1.1. A reserva é mantida sem alterações.
 ~~~
