@@ -1,4 +1,4 @@
-Por: Andrias Matheus | 22.221.030-4
+Por: Fernando Shiraishi
 # Especificação CSU0002 - Alterar detalhes da máquina
 
 |   	                | **CSU0002 - Alterar detalhes da máquina**     |
