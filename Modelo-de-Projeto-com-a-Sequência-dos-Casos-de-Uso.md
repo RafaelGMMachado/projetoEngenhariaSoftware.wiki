@@ -18,7 +18,7 @@ Tela de quando acaba o período de utilização da máquina.
 
 ### Andrias Matheus
 <details>
-<summary>Telas Disponibiliza Máquina Locação</summary>
+<summary>Disponibiliza Máquina Locação</summary>
 ## Disponibiliza Máquina Locação
 ![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao4_Fernando.png)
 </details>
