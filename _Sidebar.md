@@ -21,4 +21,4 @@
 
 ***
 - [Diagrama de Domínio](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Diagrama-de-Dom%C3%ADnio)
-- [Sequência dos Casos de Uso](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Sequ%C3%AAncia-dos-casos-de-uso)
+- [Modelo de Projeto](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Modelo-de-Projeto-com-a-Sequ%C3%AAncia-dos-Casos-de-Uso)
