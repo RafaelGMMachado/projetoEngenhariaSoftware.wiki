@@ -12,12 +12,12 @@
 - [Casos de Uso](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Casos-de-Uso)
 - [Dicionário de Dados](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Dicionário-de-Dados)
 ***
-- [Especificação | CSU0001](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0001)
-- [Especificação | CSU0002](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0002)
+- [Especificação | CSU0001 | Fernando](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0001)
+- [Especificação | CSU0002 | Fernando](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0002)
 - [Especificação | CSU0003 | Rafael](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0003)
-- [Especificação | CSU0004](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0004)
+- [Especificação | CSU0004 | Andrias](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0004)
 - [Especificação | CSU0005 | Rafael](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0005)
-- [Especificação | CSU0006](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0006)
+- [Especificação | CSU0006 | Andrias](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU0006)
 
 ***
 - [Diagrama de Domínio](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/wiki/Diagrama-de-Dom%C3%ADnio)
