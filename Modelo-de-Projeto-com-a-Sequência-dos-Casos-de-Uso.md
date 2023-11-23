@@ -10,6 +10,7 @@
 
 <details>
 <summary>Usar Máquina</summary>
+
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/SequenciaDeUso/SequenciaUsar.drawio.png)
 
 </details>
