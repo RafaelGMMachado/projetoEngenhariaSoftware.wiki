@@ -3,7 +3,9 @@
 ### Rafael Machado
 <details>
 <summary>Agendar uso de Máquina</summary>
+
 ![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/SequenciaDeUso/SequenciaAgendarUso.png)
+
 Tela que mostra os agendamentos do locatário. Quando está no período alocado, o botão "start" fica liberado para o locatário usar a máquina.
 </details>
 
