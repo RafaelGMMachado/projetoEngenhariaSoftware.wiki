@@ -13,13 +13,15 @@ Por: Rafael Machado | 22.221.052-8
 
 ### Fluxo Principal
 ~~~
-1. O sistema exibe as máquinas disponíveis para reserva;
-2. O locatário escolhe a máquina;
-3. O sistema exibe agenda da máquina escolhida;
-4. O locatário escolhe data e período de reserva;
-5. O sistema solicita dados bancários;
-6. O locatário confirma reserva;
-7. O sistema notifica o locatário o status da reserva.
+1. Locatário escolhe alugar uma máquina
+2. O sistema verifica as máquinas disponíveis para reserva;
+3. O sistema exibe as máquinas disponíveis para reserva;
+4. O locatário escolhe a máquina;
+5. O sistema exibe agenda da máquina escolhida;
+6. O locatário escolhe período de reserva;
+7. O sistema solicita dados bancários;
+8. O locatário confirma reserva;
+9. O sistema realiza reserva da locação;
 ~~~
 
 ### Fluxo de Exceção
