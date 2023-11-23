@@ -10,8 +10,8 @@
 
 <details>
 <summary>Usar Máquina</summary>
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Rafael_UsarMaquina4.png)
-Tela de quando acaba o período de utilização da máquina.
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/SequenciaDeUso/SequenciaUsar.drawio.png)
+
 </details>
 
 
