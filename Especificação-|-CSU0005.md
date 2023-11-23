@@ -13,12 +13,15 @@ Por: Rafael Machado | 22.221.052-8
 
 ### Fluxo Principal
 ~~~
-1. O locatário seleciona a reserva;
-2. O sistema habilita o início da máquina;
-3. O locatário inicia a reserva;
-4. O sistema prepara e inicia o ambiente;
-5. O locatário finaliza o uso da reserva;
-4. O sistema disponibiliza a avaliação do uso da máquina para o locatário.
+1. O locatário escolhe usar uma máquina alocada;
+2. O sistema verifica as alocações do locatário;
+3. O sistema exibe as alocações do locatário;
+4. O locatário escolhe uma máquina que está disponível para ele;
+5. O sistema prepara o ambiente virtual da máquina;
+6. O sistema inicia o ambiente para uso do locatário;
+7. O locatário utiliza a máquina durante o tempo disponível;
+8. O sistema desconecta o locatário do ambiente;
+9. O sistema disponibiliza a avaliação do uso da máquina para o locatário.
 ~~~
 
 ### Fluxo de Exceção
