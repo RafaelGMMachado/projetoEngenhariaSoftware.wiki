@@ -22,7 +22,7 @@
 <details>
 <summary>Disponibiliza Máquina Locação</summary>
 
-![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/Tela_Disponibiliza_Maquina_Locacao4_Fernando.png)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/SequenciaDeUso/SequenciaDeUsoDisponibilizarMaquina.jpg)
 </details>
 
 <details>
