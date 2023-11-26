@@ -27,7 +27,7 @@
 
 <details>
 <summary>Alterar/Visualizar agenda (locador)</summary>
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/Telas/5_Message_reprovada_Andrias.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/SequenciaDeUso/SequenciaDeUsoAlterarAgenda.jpg)
 </details>
 
 ***
