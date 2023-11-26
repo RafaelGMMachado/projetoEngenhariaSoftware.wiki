@@ -22,13 +22,13 @@
 <details>
 <summary>Disponibiliza Máquina Locação</summary>
 
-![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/SequenciaDeUso/SequenciaDeUsoDisponibilizarMaquina.jpg)
+![Tela_EspecificacoesComputador](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/SequenciaDeUso/SequenciaDeUsoDisponibilizar2.jpg)
 </details>
 
 <details>
 <summary>Alterar/Visualizar agenda (locador)</summary>
 
-![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/SequenciaDeUso/SequenciaDeUsoAlterarAgenda.jpg)
+![Tela_Cadastro](https://github.com/RafaelGMMachado/projetoEngenhariaSoftware/blob/main/image/SequenciaDeUso/SequenciaDeUsoAlterar2.jpg)
 </details>
 
 ***
